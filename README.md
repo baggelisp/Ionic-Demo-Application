@@ -1,11 +1,15 @@
 # Ionic Demo - The Movies Application
 
-## Live Demo
+A cross-platform movie app built with **Ionic**, **Angular** and **Capacitor**, with **NgRx** for state. It runs on the web, Android and iOS from one code base.
 
-Live demo of the application deployed on [Vercel](https://ionic-demo-application.vercel.app/login)
+**Stack:** Ionic 6 · Angular · Capacitor · NgRx Store
 
-Link: [https://ionic-demo-application.vercel.app/login](https://ionic-demo-application.vercel.app/login)
+## Run it
 
+```bash
+npm install
+npm start        # http://localhost:4200
+```
 
 ## Examples
 
@@ -17,3 +21,7 @@ Link: [https://ionic-demo-application.vercel.app/login](https://ionic-demo-appli
 ![Example 3](images/4.png)
 4.
 ![Example 4](images/5.png)
+
+## License
+
+MIT
